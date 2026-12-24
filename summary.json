@@ -1,0 +1,35 @@
+{
+  "problem_id": "PC-2405",
+  "title": "Can magnetic equilibrium feedback drive a tokamak edge transport barrier?",
+  "shard_count": 8,
+  "shard_files": [
+    "results_0.json.gz",
+    "results_1.json.gz",
+    "results_2.json.gz",
+    "results_3.json.gz",
+    "results_4.json.gz",
+    "results_5.json.gz",
+    "results_6.json.gz",
+    "results_7.json.gz"
+  ],
+  "headline": "320-run reduced tokamak edge-transport-barrier equilibrium-feedback sweep: `0/320` L-H transitions detected, `0/320` entered second stability",
+  "metrics": {
+    "n_runs": 320,
+    "transitions": 0,
+    "second_stability": 0
+  },
+  "checks": [
+    {
+      "fn": "ALL",
+      "kind": "agg_runs_count_true",
+      "key": "transition_detected",
+      "val": 0
+    },
+    {
+      "fn": "ALL",
+      "kind": "agg_runs_count_true",
+      "key": "second_stability_entered",
+      "val": 0
+    }
+  ]
+}
