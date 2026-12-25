@@ -1,8 +1,20 @@
 {
   "problem_id": "PC-2405",
   "title": "Can magnetic equilibrium feedback drive a tokamak edge transport barrier?",
+  "solver": "solve_fixed.cpp",
+  "legacy_solver": "solve.cpp",
   "shard_count": 8,
   "shard_files": [
+    "results_fixed_0.json.gz",
+    "results_fixed_1.json.gz",
+    "results_fixed_2.json.gz",
+    "results_fixed_3.json.gz",
+    "results_fixed_4.json.gz",
+    "results_fixed_5.json.gz",
+    "results_fixed_6.json.gz",
+    "results_fixed_7.json.gz"
+  ],
+  "legacy_shard_files": [
     "results_0.json.gz",
     "results_1.json.gz",
     "results_2.json.gz",
@@ -12,24 +24,132 @@
     "results_6.json.gz",
     "results_7.json.gz"
   ],
-  "headline": "320-run reduced tokamak edge-transport-barrier equilibrium-feedback sweep: `0/320` L-H transitions detected, `0/320` entered second stability",
+  "headline": "320-run corrected reduced tokamak ETB equilibrium-feedback sweep: `0/320` sustained pedestals, `0/320` entered second stability, `204/320` transient edge-gradient jumps >0.22 (`184/320` ramp-up; `173/320` gradient-only >=5 samples; `0/320` legacy coupled flag); single-sign flux in 160/160 GS runs, axis shift 2.40-12.10 cm (a=60 cm), shear correction active 16000/16000 steps",
   "metrics": {
     "n_runs": 320,
-    "transitions": 0,
-    "second_stability": 0
+    "gs_runs": 160,
+    "legacy_coupled_transitions": 0,
+    "second_stability": 0,
+    "edge_grad_jump_gt_0p22": 204,
+    "edge_grad_jump_gt_0p22_rampup": 184,
+    "grad_jump_sustained_5": 173,
+    "grad_jump_sustained_5_rampup": 120,
+    "sustained_pedestal": 0,
+    "sustained_pedestal_rampup": 0,
+    "max_ped_hold_samples": 0,
+    "psi_single_sign_runs": 160,
+    "neg_psi_total": 0,
+    "full_shift_signed_cm": [
+      2.4,
+      9.58
+    ],
+    "full_shift_sampled_cm": [
+      2.82,
+      4.11,
+      9.57
+    ],
+    "no_bootstrap_shift_signed_cm": [
+      2.4,
+      12.1
+    ],
+    "no_bootstrap_shift_sampled_cm": [
+      2.86,
+      4.29,
+      11.69
+    ],
+    "shear_corr_active_frac_min": 1
+  },
+  "legacy_metrics": {
+    "n_runs": 320,
+    "transitions_coupled": 0,
+    "second_stability": 0,
+    "jumps_gt_0p22": 200,
+    "gs_shift_sampled_cm": [
+      24.15,
+      59.85
+    ]
   },
   "checks": [
     {
-      "fn": "ALL",
       "kind": "agg_runs_count_true",
       "key": "transition_detected",
       "val": 0
     },
     {
-      "fn": "ALL",
       "kind": "agg_runs_count_true",
       "key": "second_stability_entered",
       "val": 0
+    },
+    {
+      "kind": "agg_runs_count_true",
+      "key": "edge_grad_jump_gt_0p22",
+      "val": 204
+    },
+    {
+      "kind": "agg_runs_count_true",
+      "key": "edge_grad_jump_gt_0p22_rampup",
+      "val": 184
+    },
+    {
+      "kind": "agg_runs_count_true",
+      "key": "grad_jump_sustained_5",
+      "val": 173
+    },
+    {
+      "kind": "agg_runs_count_true",
+      "key": "grad_jump_sustained_5_rampup",
+      "val": 120
+    },
+    {
+      "kind": "agg_runs_count_true",
+      "key": "sustained_pedestal",
+      "val": 0
+    },
+    {
+      "kind": "agg_runs_count_true",
+      "key": "sustained_pedestal_rampup",
+      "val": 0
+    },
+    {
+      "kind": "agg_runs_max",
+      "key": "max_ped_hold_samples",
+      "val": 0
+    },
+    {
+      "kind": "agg_runs_count_mode_true",
+      "mode": "full",
+      "key": "edge_grad_jump_gt_0p22",
+      "val": 75
+    },
+    {
+      "kind": "agg_runs_count_mode_true",
+      "mode": "no_bootstrap",
+      "key": "edge_grad_jump_gt_0p22",
+      "val": 26
+    },
+    {
+      "kind": "agg_runs_count_mode_true",
+      "mode": "no_shafranov",
+      "key": "edge_grad_jump_gt_0p22",
+      "val": 77
+    },
+    {
+      "kind": "agg_runs_count_mode_true",
+      "mode": "frozen_eq",
+      "key": "edge_grad_jump_gt_0p22",
+      "val": 26
+    },
+    {
+      "kind": "agg_runs_count_mode_true",
+      "mode": "full",
+      "key": "psi_single_sign",
+      "val": 120
+    },
+    {
+      "kind": "agg_runs_count_mode_true",
+      "mode": "no_bootstrap",
+      "key": "psi_single_sign",
+      "val": 40
     }
   ]
 }

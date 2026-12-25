@@ -1,1 +1,2 @@
 {"event": "verified_partial_pack", "problem_id": "PC-2405", "shards": 8, "checks": 2, "check_output_sha256": "c189774c4c8f075779201c5ff8a731d9e0e394642488008a2debd7e00d26a881"}
+{"event": "revision_1_verified", "problem_id": "PC-2405", "fixed_shards": 8, "gs_runs_verified": 160, "checks": 15, "manifest_files": 21, "tamper_tests_rejected": 7, "check_output_sha256": "4d2a1b0c1fa63f4cb543149c8e8025f983d3bc936309188b99e487766699a811"}

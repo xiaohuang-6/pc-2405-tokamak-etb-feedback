@@ -1,3 +1,4 @@
 PC-2405 PHYSICS VERIFICATION: PASS
-shards=8 physics_checks_verified=2 manifest_files=10
-tamper_tests={'bad_manifest_sha': 'REJECTED', 'perturbed_shard_count': 'REJECTED', 'perturbed_observable': 'REJECTED', 'perturbed_flag': 'REJECTED'}
+fixed_shards=8 gs_runs_verified=160 physics_checks_verified=15 manifest_files=21
+fixed_counts=jumps_gt_0p22:204/320,rampup_jumps:184/320,grad_sustained_5:173/320,sustained_pedestal:0/320,second_stability:0/320,legacy_coupled_trans:0/320
+tamper_tests={'bad_manifest_sha': 'REJECTED', 'perturbed_shard_count': 'REJECTED', 'perturbed_observable': 'REJECTED', 'perturbed_psi_sign': 'REJECTED', 'perturbed_axis_shift': 'REJECTED', 'perturbed_shear_step': 'REJECTED', 'perturbed_flag': 'REJECTED'}
