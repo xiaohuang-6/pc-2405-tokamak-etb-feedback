@@ -1,4 +1,4 @@
 PC-2405 PHYSICS VERIFICATION: PASS
-fixed_shards=8 gs_runs_verified=160 physics_checks_verified=15 manifest_files=21
-fixed_counts=jumps_gt_0p22:204/320,rampup_jumps:184/320,grad_sustained_5:173/320,sustained_pedestal:0/320,second_stability:0/320,legacy_coupled_trans:0/320
-tamper_tests={'bad_manifest_sha': 'REJECTED', 'perturbed_shard_count': 'REJECTED', 'perturbed_observable': 'REJECTED', 'perturbed_psi_sign': 'REJECTED', 'perturbed_axis_shift': 'REJECTED', 'perturbed_shear_step': 'REJECTED', 'perturbed_flag': 'REJECTED'}
+fixed_shards=8 gs_runs_verified=160 physics_checks_verified=30 picard_runs=15 manifest_files=34
+rev2_counts=jumps_gt_0p22:214/320,rampup_jumps:201/320,grad_sustained_5:185/320,sustained_pedestal:6/320,sustained_pedestal_rampup:3/320,second_stability:7/320,second_stability_any_step:33/320,legacy_coupled_trans:4/320
+tamper_tests={'bad_manifest_sha': 'REJECTED', 'perturbed_shard_count': 'REJECTED', 'perturbed_observable': 'REJECTED', 'perturbed_psi_sign': 'REJECTED', 'perturbed_axis_shift': 'REJECTED', 'perturbed_shear_step': 'REJECTED', 'perturbed_sauter_coeff': 'REJECTED', 'perturbed_jdiff_cons': 'REJECTED', 'perturbed_picard_2nd': 'REJECTED', 'perturbed_flag': 'REJECTED'}
